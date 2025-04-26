@@ -1,6 +1,10 @@
 # 🚀 Vanguard Systems 2025 - Gestión de Inventarios 🚀
 
-[![Logo de Vanguard Systems](https://avatars.githubusercontent.com/u/207786742?s=400&u=e66fed241890d4449ca30faf4ab35246cd241aab&v=4)](https://github.com/Vanguard-Systems-Dos/gestor-inventario)
+<p align="center">
+  <a href="https://github.com/Vanguard-Systems-Dos/gestor-inventario">
+    <img src="https://avatars.githubusercontent.com/u/207786742?s=400&u=e66fed241890d4449ca30faf4ab35246cd241aab&v=4" alt="Logo de Vanguard Systems" width="250px">
+  </a>
+</p>
 
 **¡Bienvenidos al corazón del proyecto Vanguard Systems!** Impulsados como estudiantes de 2° año de la **Tecnicatura en Desarrollo de Software**, estamos creando un **gestor de inventarios** innovador y adaptable para el mundo real.
 
