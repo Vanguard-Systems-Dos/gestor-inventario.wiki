@@ -29,5 +29,17 @@ El objetivo es definir de manera clara el alcance, funcionalidades y restriccion
 
 ## 📂 Acceso al Documento completo
 
-> 🔗 [Consultar el Documento IEEE 830](LINK)
+> 🔗 [Consultar el Documento IEEE 830](https://docs.google.com/document/d/1FsE4wex16LyUQdRN9nGfI-Q0CTM2Icl64Jc9rSRIE2Y/edit?tab=t.0)
+
+# 📋 Plantilla de Historias de Usuario y Product Backlog
+
+Esta sección contiene la estructura base para la redacción de **Historias de Usuario** y el acceso al **Product Backlog** del proyecto de **Vanguard Systems**.
+
+El Backlog centraliza las funcionalidades planificadas, priorizadas y detalladas, siguiendo buenas prácticas de desarrollo ágil.
+
+---
+
+## 📂 Acceso al Documento completo
+
+> 🔗 [Consultar el Product Backlog y Plantilla de Historias de Usuario](https://docs.google.com/spreadsheets/d/1iMw4AXs-lD2Cgmw8DYuDwi4TL9yrGNUu/edit?gid=1094992009#gid=1094992009)
 ---
