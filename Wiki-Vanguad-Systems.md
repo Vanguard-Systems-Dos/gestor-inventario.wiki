@@ -16,3 +16,18 @@
 
 
 </div>
+
+# 🗂️ Registro de Actividades y Novedades
+
+## 📋 Acceso rápido a las tareas asignadas
+> 🔗 [Tablero de Gestión de Proyecto en GitHub](https://github.com/orgs/Vanguard-Systems-Dos/projects/1)
+
+# 📄 Documento de Especificación de Requerimientos de Software (IEEE 830)
+
+En esta sección presentamos la documentación del sistema siguiendo el estándar **IEEE 830** para especificación de requerimientos.  
+El objetivo es definir de manera clara el alcance, funcionalidades y restricciones del sistema que desarrollará **Vanguard Systems**.
+
+## 📂 Acceso al Documento completo
+
+> 🔗 [Consultar el Documento IEEE 830](LINK)
+---
