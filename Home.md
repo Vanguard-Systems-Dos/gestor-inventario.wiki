@@ -13,7 +13,6 @@
 
 | Miembro del Equipo | Rol Principal             | Perfil             |
 | :----------------- | :-------------------------- | :----------------- |
-| **Julieta Victoria Cabrera** | Developer Team         | [![GitHub](https://img.shields.io/badge/GitHub-%2324292e.svg?style=flat&logo=github)](https://github.com/JuliCabrera) [![Email](https://img.shields.io/badge/Email-%23EA4335.svg?style=flat&logo=gmail)](mailto:juliecabrera56@gmail.com) |
 | **Aldo Alejandro Minoldo** | Developer Team     | [![GitHub](https://img.shields.io/badge/GitHub-%2324292e.svg?style=flat&logo=github)](https://github.com/AAMinoldo) [![Email](https://img.shields.io/badge/Email-%23EA4335.svg?style=flat&logo=gmail)](mailto:minoldoaldo@gmail.com) |
 | **Nicolas Federico Minoldo** | Developer Team     | [![GitHub](https://img.shields.io/badge/GitHub-%2324292e.svg?style=flat&logo=github)](https://github.com/NicolasMinoldo) [![Email](https://img.shields.io/badge/Email-%23EA4335.svg?style=flat&logo=gmail)](mailto:minoldonico@gmail.com) |
 | **Patricio Esteban Rodriguez** | Developer Team     | [![GitHub](https://img.shields.io/badge/GitHub-%2324292e.svg?style=flat&logo=github)](https://github.com/1PatoRod) [![Email](https://img.shields.io/badge/Email-%23EA4335.svg?style=flat&logo=gmail)](mailto:rpatricioesteban@gmail.com) |
